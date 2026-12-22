@@ -43,13 +43,43 @@
 # print("remainder:",num1%num2 )
 #----------conditional statement-------
 
-# if else
-age=int(input("enter your age:"))
-if age>=18 and age<30:
-    print("you are an adult ")
-elif age<18 and age>=13:
-    print("you are teenager")
-elif age<13:
-    print("you are a child")
-elif age>=30 and age<60:
-    print("you")        
+# # if else
+# age=int(input("enter your age:"))
+# if age>=18 and age<30:
+#     print("you are an adult ")
+# elif age<18 and age>=13:
+#     print("you are a teenager")
+# elif age<13:
+#     print("you are a child")
+# elif age>=30 and age<60:
+#     print("you are in middle age")
+# else:
+    # 
+#-----------random numbers----------
+import random
+
+r=random.randint(5,25)
+num=int(input("enter a number:"))
+if num<r:
+    print("guessed number is lower than random number")
+elif num>r:
+    print("guessed number is greater than random number")
+else:
+    print("you guessed the right number")
+print("random number is:",r)
+#-----------seed in random------
+import random
+random.seed(55)
+r=random.randint(15,80)
+num=int(input("enter a number:"))
+if num<r:
+    print("number guessed is low")
+elif num>r:
+    print("number guessed is high")
+else:
+    print("you guessed right")
+print("random number is:",r)
+ 
+
+
+
